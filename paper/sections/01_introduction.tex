@@ -1,0 +1,98 @@
+\section{Introduction}
+
+Two subgroups $H$ and $K$ of a finite group $G$ are \emph{Gassmann
+equivalent} (or almost conjugate) if every conjugacy class of $G$ meets $H$
+and $K$ in the same number of elements; equivalently, the permutation
+characters of $G/H$ and $G/K$ coincide. Nonconjugate Gassmann-equivalent
+pairs are the group-theoretic engine behind arithmetically equivalent number
+fields \cite{Gassmann1926,Perlis1977} and isospectral manifolds
+\cite{Sunada1985}, and the underlying phenomenon --- nonisomorphic actions
+with the same permutation character --- is classical and occurs cheaply:
+it exists for every non-cyclic finite group \cite{Webster2007}. What is not
+cheap is an exhaustive census of the transitive, subgroup-realized case
+inside a fixed natural family: given a specific simple group and a specific
+geometrically defined list of subgroups, decide exactly which members
+collide.
+
+This note records such a census. Let $\Phi$ be a root system of type $E_7$,
+let $W=W(\Phi)$ be its Weyl group, and let
+\[
+G \;=\; W/\langle w_0\rangle \;\cong\; \Sp(6,2),
+\qquad |G| = 1{,}451{,}520,
+\]
+where $w_0=-1$ is the central longest element. Every root subsystem
+$\Psi\subseteq\Phi$ generates a reflection subgroup of $W$, whose image
+$H_\Psi\le G$ we call the \emph{projective placement image} of $\Psi$. Oshima's
+classification of subsystems of root systems \cite{Oshima2006} yields, as in
+the census note \cite{P30repo}, a list of $46$ exceptional $E_7$ placement
+rows: subsystem types together with their inequivalent placements, with
+repeated types kept as distinct rows. This finite list is the declared
+classification universe of the present note.
+
+\begin{thmA}[Census; proved in \cref{sec:census}]
+The $46$ exceptional $E_7$ root-subsystem placement rows induce exactly $43$
+conjugacy classes of projective placement images in $G$. Among these $43$
+classes there are exactly three nontrivial Gassmann equivalence classes,
+each consisting of two nonconjugate classes. Their subsystem types and
+subgroup orders are
+\[
+4A_1\colon\ 16, \qquad
+A_3{+}2A_1\colon\ 96, \qquad
+A_5{+}A_1\colon\ 1440 .
+\]
+There are no further same-type or cross-type collisions in this universe.
+\end{thmA}
+
+Theorem~A is a classification \emph{relative to the declared Oshima
+placement universe}; it is not a classification of all subgroups of
+$\Sp(6,2)$. The companion results describe the structure of the three
+pairs. Their Burnside-ring differences span a saturated rank-three
+sublattice of the kernel of linearization, and all three relations are
+imprimitive in the sense of Bartel--Dokchitser (Theorem~B). Every complex
+fixed-space dimension agrees inside each pair, so no linear invariant
+separates the members; the orbit-size profiles of the natural $63$-point
+action do separate all three pairs (Theorem~C), although they are not a
+universal separator even among subgroups of $G$ of the same abstract types.
+Every $G$-equivariant operator has equal characteristic polynomials on the
+two fixed spaces, and the three induced pairs of equitable quotients of the
+$63$-point non-orthogonality graph are cospectral but not
+permutation-similar (Theorem~D). Finally, $\Sp(6,2)$ is a complete group,
+so the members of each pair are not related by any abstract automorphism
+(\cref{rem:complete}).
+
+The division of labor is stated exactly. Oshima's tables supply the
+placement universe; the Gassmann formalism, the fixed-space consequences,
+the Brauer-relation framework with its primitivity theory, and the
+isospectrality mechanism are classical imports
+\cite{Gassmann1926,Perlis1977,Sunada1985,BartelDokchitser2015}. The
+general problem of when nonconjugate subgroups induce the same permutation
+character has a substantial literature: Feit, Guralnick, and Guralnick--Wales
+classified the degrees that are products of at most two primes
+\cite{Feit1980,Guralnick1983,GuralnickWales1985}, de~Smit and Lenstra
+characterized the degrees realized by solvable groups
+\cite{deSmitLenstra2000}, and stronger equivalence notions are surveyed in
+\cite{Klingen1998,Sutherland2021}. All of these results vary the ambient
+group; none of them fixes $\Sp(6,2)$, and the coset degrees occurring here
+($90{,}720$, $15{,}120$, and $1{,}008$) lie far outside the classified
+two-prime range. On the database side, the LMFDB labeling scheme for
+subgroups is itself built on Gassmann classes and exhibits explicit database
+Gassmann pairs \cite{CombesJPRRS2024,LMFDB}; for the group
+$\Sp(6,2)$, however, the stored subgroup labels use the fallback format, so
+the collision structure recorded here is not published there. The
+contribution of this note is therefore the explicit census, its realization
+by $E_7$ root placements, and the accompanying replayable witnesses --- not
+any new mechanism.
+
+We do not claim a new classification of root subsystems or reflection
+subgroups \cite{Oshima2006,DynkinMinchenko2010}, a classification of the
+subgroups of $\Sp(6,2)$, a universal orbit-profile separation criterion, a
+new strongly regular graph (the carrier graph is the complement of the
+classical symplectic collinearity graph \cite{BrouwerVanMaldeghem2022}), or
+any novelty in the underlying representation-theoretic mechanisms.
+
+The proof is computer-assisted in a narrow, fully replayable sense: the
+finite facts are certified by a deterministic engine and independently
+re-derived by a second, self-contained engine that reads a single
+de-labelled certificate file and uses no character or conjugacy-class data
+(\cref{sec:boundary}). Explicit matrix generators for all six subgroups are
+listed in \cref{app:generators}.

@@ -1,0 +1,48 @@
+\section{Nonlinear separation on 63 points}
+\label{sec:separation}
+
+Theorem~B says linear invariants cannot see the difference inside a pair.
+The natural $63$-point action does.
+
+\begin{thmC}[Orbit-size separation]
+For each of the three pairs, the two members have the same number of orbits
+on $\Om$, but different orbit-size multisets:
+\begin{center}
+\small
+\begin{tabular}{@{}lllr@{}}
+\toprule
+Type & First member & Second member & Orbits \\
+\midrule
+$4A_1$ & $1^{7}\,4^{12}\,8$ & $1^{7}\,2^{4}\,4^{6}\,8^{3}$ & $20$ \\
+$A_3{+}2A_1$ & $1^{3}\,4\,6^{2}\,8^{4}\,12$ &
+$1^{3}\,2^{2}\,6^{2}\,8^{2}\,12\,16$ & $11$ \\
+$A_5{+}A_1$ & $1\,12\,15^{2}\,20$ & $1\,2\,15^{2}\,30$ & $5$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+In particular the members of each pair are nonconjugate in $G$.
+\end{thmC}
+
+\begin{proof}
+The orbit multisets are a finite computation, certified by both engines.
+The equality of orbit \emph{counts} is forced: the number of $H$-orbits on
+$\Om$ equals $\dim \C[\Om]^{H}$, which is a fixed-space dimension and hence
+equal inside each pair by Theorem~B. The orbit-size \emph{multiset} is not
+a linear invariant of $\C[\Om]$, and it differs in all three cases.
+\end{proof}
+
+\begin{remark}[Not a universal separator]
+\label{rem:notuniversal}
+The orbit-size profile on $\Om$ separates the three placement pairs, but it
+is not a universal Gassmann separator among subgroups of $G$, not even
+among subgroups of the same three abstract types. In the full LMFDB family
+of the $44$ conjugacy classes of subgroups of $G$ of abstract types
+$C_2^4$ (order $16$, $24$ classes), the type of order $96$ ($18$ classes),
+and the type of order $1440$ ($2$ classes), there are exactly ten
+nontrivial Gassmann buckets producing twelve unordered collision pairs;
+the $63$-point profile separates ten of the twelve and fails exactly for
+the two pairs with LMFDB labels \texttt{1451520.a.90720.BY/BZ} and
+\texttt{1451520.a.15120.P/Q} \cite{LMFDB}. (This $44$-class family was
+selected after the three placement types were known; it is recorded as a
+local lemma, not as a natural-family theorem.)
+\end{remark}

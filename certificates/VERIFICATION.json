@@ -1,0 +1,218 @@
+{
+  "census": {
+    "checks": {
+      "all_46_orders_and_profiles_recomputed": true,
+      "e7_rebuilt_63_points_32_valent": true,
+      "exactly_three_nonconjugate_gassmann_pairs": true,
+      "gassmann_pairs_match_paper_types_orders_supports_profiles": true,
+      "induced_conjugacy_classes_is_43": true,
+      "one_conjugate_image_collision": true,
+      "row_count_is_46": true,
+      "two_identical_image_collisions": true
+    },
+    "detail": {
+      "conjugate_image_pairs": [
+        [
+          "R11",
+          "R46"
+        ]
+      ],
+      "gassmann_pairs": [
+        {
+          "class_support": 5,
+          "order": 16,
+          "profiles": [
+            [
+              [
+                1,
+                7
+              ],
+              [
+                4,
+                12
+              ],
+              [
+                8,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                8,
+                3
+              ]
+            ]
+          ],
+          "rows": [
+            "R17",
+            "R18"
+          ],
+          "type": "4A1"
+        },
+        {
+          "class_support": 11,
+          "order": 96,
+          "profiles": [
+            [
+              [
+                1,
+                3
+              ],
+              [
+                4,
+                1
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                8,
+                4
+              ],
+              [
+                12,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                3
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                6,
+                2
+              ],
+              [
+                8,
+                2
+              ],
+              [
+                12,
+                1
+              ],
+              [
+                16,
+                1
+              ]
+            ]
+          ],
+          "rows": [
+            "R30",
+            "R31"
+          ],
+          "type": "A3+2A1"
+        },
+        {
+          "class_support": 17,
+          "order": 1440,
+          "profiles": [
+            [
+              [
+                1,
+                1
+              ],
+              [
+                12,
+                1
+              ],
+              [
+                15,
+                2
+              ],
+              [
+                20,
+                1
+              ]
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                15,
+                2
+              ],
+              [
+                30,
+                1
+              ]
+            ]
+          ],
+          "rows": [
+            "R39",
+            "R40"
+          ],
+          "type": "A5+A1"
+        }
+      ],
+      "identical_image_pairs": [
+        [
+          "R20",
+          "R21",
+          "6A1",
+          "7A1"
+        ],
+        [
+          "R43",
+          "R44",
+          "D4+2A1",
+          "D4+3A1"
+        ]
+      ],
+      "induced_classes": 43,
+      "nonconjugate_nongassmann_equal_order_pairs": 9
+    }
+  },
+  "checks_passed": 19,
+  "checks_total": 19,
+  "failures": [],
+  "mode": "full",
+  "paper": "Explicit Gassmann Pairs from E7 Root-Subsystem Placements in Sp(6,2)",
+  "pass": true,
+  "witness": {
+    "checks": {
+      "ambient_order_is_1451520": true,
+      "ambient_transitive_on_63_points": true,
+      "burnside_lattice_rank3_gcd1_imprimitive": true,
+      "certificate_is_delabelled": true,
+      "class_supports_are_5_11_17": true,
+      "member_orbit_profiles_match_certificate": true,
+      "orbital_graph_symmetric_32_valent": true,
+      "quotient_pairs_cospectral_match_certificate": true,
+      "quotient_pairs_not_permutation_similar": true,
+      "six_member_orders_replay_16_96_1440": true,
+      "three_pairs_gassmann_without_class_names": true
+    },
+    "detail": {
+      "certificate_sha256": "4E2D69FFAB32A5DBC0505C453367E3B928DE0E9FFDFBB8E7284AF5204C2E3633",
+      "class_supports": {
+        "PAIR-1440": 17,
+        "PAIR-16": 5,
+        "PAIR-96": 11
+      }
+    }
+  }
+}

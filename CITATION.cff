@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or paper companion package, please cite it as below."
+title: "Explicit Gassmann Pairs from E7 Root-Subsystem Placements in Sp(6,2)"
+type: software
+authors:
+  - family-names: Babanskyy
+    given-names: Oleksiy
+    orcid: "https://orcid.org/0009-0001-6176-6208"
+repository-code: "https://github.com/aconsciousfractal/FCIG-Gassmann-Pairs-E7-Root-Placements"
+license: MIT
+date-released: "2026-07-11"
+keywords:
+  - gassmann-equivalence
+  - almost-conjugate-subgroups
+  - symplectic-group
+  - Sp-6-2
+  - E7-root-subsystems
+  - brauer-relations
+  - isospectral-quotients
+  - strongly-regular-graph
+  - census
+  - reproducibility
+  - verified-exhibit

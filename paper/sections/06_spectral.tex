@@ -1,0 +1,71 @@
+\section{Equivariant spectra and quotient witnesses}
+\label{sec:spectral}
+
+\begin{thmD}[All-equivariant spectral consequence]
+Let $V$ be a finite-dimensional complex $G$-module and $T\in\Endop_G(V)$.
+For each of the three pairs $(H,K)$,
+\[
+\operatorname{charpoly}\bigl(T|_{V^{H}}\bigr)
+\;=\;
+\operatorname{charpoly}\bigl(T|_{V^{K}}\bigr).
+\]
+\end{thmD}
+
+\begin{proof}
+Decompose $V=\bigoplus_U U\otimes M_U$ over the irreducible $G$-modules
+$U$, with multiplicity spaces $M_U$. Then $V^{H}=\bigoplus_U U^{H}\otimes
+M_U$, and every $G$-equivariant $T$ acts on the $U$-isotypic summand as
+$\mathrm{id}_U\otimes T_U$ for some $T_U\in\Endop(M_U)$. Hence
+\[
+\operatorname{charpoly}\bigl(T|_{V^{H}}\bigr)
+=\prod_U \operatorname{charpoly}(T_U)^{\dim U^{H}},
+\]
+and the exponents agree for $H$ and $K$ by Theorem~B. This is the standard
+isospectrality mechanism \cite{Sunada1985} in finite form; it does not
+produce a canonical isomorphism between $V^{H}$ and $V^{K}$.
+\end{proof}
+
+\begin{corollary}[Cospectral quotient pairs]
+\label{cor:quotients}
+For each pair, the two equitable quotient matrices of the graph $\Gam$ by
+the orbit partitions of the two members are cospectral:
+\begin{center}
+\small
+\begin{tabular}{@{}lcl@{}}
+\toprule
+Type & Quotient size & Common spectrum \\
+\midrule
+$4A_1$ & $20\times 20$ & $32^{1}\;4^{9}\;(-4)^{10}$ \\
+$A_3{+}2A_1$ & $11\times 11$ & $32^{1}\;4^{5}\;(-4)^{5}$ \\
+$A_5{+}A_1$ & $5\times 5$ & $32^{1}\;4^{2}\;(-4)^{2}$ \\
+\bottomrule
+\end{tabular}
+\end{center}
+In all three cases the two quotient matrices are \emph{not}
+permutation-similar.
+\end{corollary}
+
+\begin{proof}
+Cospectrality: the quotient matrix $Q_H$ is the matrix of the adjacency
+operator of $\Gam$ restricted to $\C[\Om]^{H}$ in the orbit-sum basis, and
+the adjacency operator is $G$-equivariant, so Theorem~D applies with
+$V=\C[\Om]$. The exact spectra follow from the annihilating polynomial
+$(Q-32)(Q-4)(Q+4)=0$ inherited from $\Gam$ together with the trace; both
+engines solve the multiplicities by independent formulas. Failure of
+permutation similarity is a finite fact: the multiset of row data (diagonal
+entry together with the multiset of off-diagonal entries in that row)
+differs between the two members in each pair, and this multiset is a
+genuine invariant under simultaneous row/column permutation of the quotient
+matrix.
+\end{proof}
+
+\begin{remark}[Completeness of the ambient group]
+\label{rem:complete}
+$\Sp(6,2)$ is complete: it has trivial center and trivial outer
+automorphism group \cite{ATLAS}. Every automorphism is therefore inner,
+and the members of each pair, being nonconjugate, are not related by
+\emph{any} abstract automorphism of $G$. This is the same phenomenon that
+the LMFDB documentation singles out for its explicit $\mathrm{SL}(3,4)$
+database pair \cite{CombesJPRRS2024}; here it holds automatically, for
+all three pairs, by completeness.
+\end{remark}

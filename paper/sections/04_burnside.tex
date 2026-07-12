@@ -1,0 +1,53 @@
+\section{The integral relation lattice}
+\label{sec:burnside}
+
+For each of the three pairs write
+\[
+\Theta_{16}=[G/H_{16}]-[G/H_{16}'],\qquad
+\Theta_{96}=[G/H_{96}]-[G/H_{96}'],\qquad
+\Theta_{1440}=[G/H_{1440}]-[G/H_{1440}'] .
+\]
+
+\begin{thmB}[Linearization obstruction]
+The three elements $\Theta_{16},\Theta_{96},\Theta_{1440}$ lie in the
+kernel $\KG$ of the linearization map $\BG\to R_\Q(G)$. They are
+$\Z$-linearly independent and span a \emph{saturated} rank-three sublattice
+of $\KG$: no rational combination outside the span is integral. All three
+relations are imprimitive in the sense of Bartel--Dokchitser. Consequently,
+for every finite-dimensional complex $G$-module $V$ and each pair,
+\[
+\dim V^{H} \;=\; \dim V^{K},
+\]
+so no collection of complex fixed-space dimensions distinguishes the
+members of any pair.
+\end{thmB}
+
+\begin{proof}
+Membership in $\KG$ and the fixed-space equalities are the classical
+consequences \eqref{eq:fixed} of Gassmann equivalence
+\cite{Gassmann1926,Perlis1977}. For independence and saturation, express
+the relations in the basis of transitive $G$-sets
+$[G/G],[G/H_{16}],[G/H_{16}'],\dots,[G/H_{1440}']$: the coefficient matrix
+is
+\[
+\begin{pmatrix}
+0 & 1 & -1 & 0 & 0 & 0 & 0\\
+0 & 0 & 0 & 1 & -1 & 0 & 0\\
+0 & 0 & 0 & 0 & 0 & 1 & -1
+\end{pmatrix},
+\]
+because the six subgroup classes are pairwise distinct
+(\cref{sec:census}) and hence index pairwise distinct basis elements of
+$\BG$. This matrix has rank three, and the greatest common divisor of its
+thirty-five $3\times 3$ minors is $1$ (eight of them are nonzero, each
+$\pm 1$), which is exactly saturation of the spanned sublattice. Since $G$ is nonabelian simple, the imported
+Theorem~4.3 of \cite{BartelDokchitser2015} identifies $\Prim(G)\cong\Z$
+with coordinate the $[G/G]$-coefficient; all three coefficients vanish,
+so all three relations are imprimitive.
+\end{proof}
+
+\begin{remark}
+No explicit decomposition of any $\Theta$ into relations lifted or induced
+from proper subquotients is asserted here; only the vanishing of the
+primitive coordinate is used.
+\end{remark}

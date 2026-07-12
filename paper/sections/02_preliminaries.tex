@@ -1,0 +1,75 @@
+\section{Preliminaries}
+\label{sec:prelim}
+
+\subsection{The group and its natural action}
+
+Throughout, $G=W(E_7)/\{\pm 1\}\cong\Sp(6,2)$. The group $G$ is simple of
+order $1{,}451{,}520$ with $30$ conjugacy classes, and it is complete:
+its center and outer automorphism group are both trivial \cite{ATLAS}.
+
+The root system $E_7$ has $126$ roots, hence $63$ antipodal root pairs.
+The action of $W$ on root pairs factors through $G$ and is equivalent to
+the action of $\Sp(6,2)$ on the $63$ nonzero vectors of the natural
+six-dimensional symplectic $\F_2$-module; we write $\Om$ for this
+$63$-point $G$-set. On $\Om$ we fix the \emph{non-orthogonality graph}
+$\Gam$: two antipodal root pairs are adjacent when their representatives
+are not orthogonal, equivalently two nonzero vectors $x,y$ are adjacent
+when the symplectic form satisfies $B(x,y)=1$. This is the complement of
+the collinearity graph of the symplectic polar space, a classical strongly
+regular graph with parameters $(63,32,16,16)$ and spectrum
+\[
+32^{1}\;4^{27}\;(-4)^{35}
+\]
+\cite{BrouwerVanMaldeghem2022}. The graph is a single $G$-orbital: $G$
+acts transitively on its $63\cdot 32/2$ edges.
+
+\subsection{Gassmann equivalence and Brauer relations}
+
+\begin{definition}
+\label{def:gassmann}
+Subgroups $H,K\le G$ are \emph{Gassmann equivalent} if
+$|C\cap H|=|C\cap K|$ for every conjugacy class $C$ of $G$. Equivalently,
+$[G:H]=[G:K]$ and the permutation characters of $G/H$ and $G/K$ coincide;
+equivalently, $\C[G/H]\cong\C[G/K]$ as $\C[G]$-modules.
+\end{definition}
+
+For Gassmann-equivalent $H,K$ and any finite-dimensional complex
+$G$-module $V$, Frobenius reciprocity gives
+\begin{equation}
+\label{eq:fixed}
+\dim V^{H} \;=\; \langle \mathrm{Res}^G_H V, \mathbf{1}\rangle_H
+\;=\; \langle V, \C[G/H]\rangle_G \;=\; \dim V^{K}.
+\end{equation}
+
+Let $\BG$ denote the Burnside ring of $G$ and let
+$\lin\colon\BG\to R_{\Q}(G)$ be the linearization map to the rational
+representation ring. Elements of $\KG=\ker(\lin)$ are \emph{Brauer
+relations}. A Gassmann pair $(H,K)$ of nonconjugate subgroups yields the
+nonzero relation $[G/H]-[G/K]\in\KG$. Bartel and Dokchitser classified
+primitive Brauer relations; we import the following consequence of their
+Theorem~4.3 \cite{BartelDokchitser2015}: for a finite group that is not
+quasi-elementary and whose proper quotients are cyclic --- in particular
+for a nonabelian simple group --- the primitive quotient $\Prim(G)$ of
+$\KG$ is infinite cyclic, and the coordinate of a relation in $\Prim(G)$
+is its coefficient at the trivial transitive $G$-set $[G/G]$. A relation
+with vanishing $[G/G]$-coefficient is therefore imprimitive. We use this
+criterion as a black box; we do not re-prove it, and we do not compute
+explicit decompositions into relations lifted or induced from proper
+subquotients.
+
+Cycle-type rigidity results in the converse direction --- conditions on
+$G/H$ forcing every Gassmann mate of $H$ to be conjugate to $H$ --- appear
+in \cite{KammeyerKionke2024}; the pairs below necessarily avoid those
+hypotheses.
+
+\subsection{Equitable quotients}
+
+For $H\le G$, the $H$-orbit partition of $\Om$ is equitable for $\Gam$:
+the number of neighbors that a vertex of an orbit $O_i$ has inside an
+orbit $O_j$ depends only on $(i,j)$. The resulting quotient matrix $Q_H$,
+of size the number of $H$-orbits, has the property that its spectrum
+(with multiplicity) is a sub-multiset of the spectrum of $\Gam$, and its
+trivial eigenvalue is $32$. Two quotient matrices are
+\emph{permutation-similar} when one is obtained from the other by a
+simultaneous row and column permutation; permutation similarity is the
+natural isomorphism notion for quotients with unlabeled orbits.

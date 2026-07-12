@@ -1,0 +1,97 @@
+% P32 short-note manuscript.
+\documentclass[11pt,a4paper]{article}
+\pdfinfoomitdate=1
+\pdfsuppressptexinfo=-1
+\pdftrailerid{}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{thmtools}
+\usepackage{booktabs,array}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Explicit Gassmann Pairs from E7 Root-Subsystem Placements in Sp(6,2)},
+  pdfauthor={Oleksiy Babanskyy},
+}
+\usepackage[nameinlink,noabbrev,capitalise]{cleveref}
+\usepackage{enumitem}
+\usepackage{microtype}
+
+\input{macros}
+
+% Named main theorems; numbered support results within sections.
+\declaretheorem[name=Theorem A,numbered=no]{thmA}
+\declaretheorem[name=Theorem B,numbered=no]{thmB}
+\declaretheorem[name=Theorem C,numbered=no]{thmC}
+\declaretheorem[name=Theorem D,numbered=no]{thmD}
+\declaretheorem[name=Theorem,numberwithin=section]{theorem}
+\declaretheorem[name=Lemma,sibling=theorem]{lemma}
+\declaretheorem[name=Proposition,sibling=theorem]{proposition}
+\declaretheorem[name=Corollary,sibling=theorem]{corollary}
+\declaretheorem[name=Definition,style=definition,sibling=theorem]{definition}
+\declaretheorem[name=Remark,style=remark,sibling=theorem]{remark}
+
+\title{Explicit Gassmann Pairs from $E_7$ Root-Subsystem Placements\\
+in $\Sp(6,2)$}
+\author{Oleksiy Babanskyy}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We record three explicit pairs of nonconjugate Gassmann-equivalent subgroups
+of the simple group $G=\Sp(6,2)\cong W(E_7)/\{\pm 1\}$, of orders $16$, $96$,
+and $1440$, arising from root-subsystem placements of types $4A_1$,
+$A_3{+}2A_1$, and $A_5{+}A_1$ in $E_7$, and we prove that these are the only
+Gassmann collisions among the $46$ exceptional $E_7$ placement rows imported
+from Oshima's subsystem classification. This is a census relative to that
+declared placement universe, not a classification of all subgroups of
+$\Sp(6,2)$. The three Burnside-ring differences span a saturated rank-three
+sublattice of the kernel of linearization, and all three relations are
+imprimitive in the sense of Bartel--Dokchitser. Inside each pair every
+complex fixed-space dimension agrees, so no linear invariant separates the
+members; the orbit-size profiles on the natural $63$-point action do
+separate all three pairs, although they are not a universal separator. The
+induced pairs of equitable quotients of the complement of the symplectic
+collinearity graph, the strongly regular graph $\mathrm{srg}(63,32,16,16)$,
+are cospectral but not permutation-similar. Since $\Sp(6,2)$ is complete,
+the members of each pair are not related by any abstract automorphism. Every
+mechanism used is classical; the contribution of this note is the explicit
+census, its realization by root placements, and a de-labelled certificate
+verified by two independent engines, one of which re-derives Gassmann
+equivalence without any character or conjugacy-class data.
+\end{abstract}
+
+\tableofcontents
+
+\input{sections/01_introduction}
+\input{sections/02_preliminaries}
+\input{sections/03_census}
+\input{sections/04_burnside}
+\input{sections/05_separation}
+\input{sections/06_spectral}
+\input{sections/07_boundary_and_reproducibility}
+
+\appendix
+\input{sections/08_appendix_generators}
+
+\section*{Data and Code Availability}
+\label{sec:availability}
+The companion repository \path{FCIG-Gassmann-Pairs-E7-Root-Placements}
+contains this \LaTeX{} source, the compiled title-named PDF, and a single
+self-contained standard-library verifier \path{scripts/verify.py} that runs
+two independent checks. PART~1 rebuilds the $E_7$ root system and the
+$63$-point action of $\Sp(6,2)$ from scratch, reads the $46$ declared
+placement rows \path{scripts/e7_placement_rows_oshima.json}, and recomputes
+the census of Theorem~A --- the $46\to 43$ induced classes and the exactly
+three Gassmann pairs, with their orders, class supports, and orbit profiles
+--- checking each value against this paper. PART~2 reads only the de-labelled
+certificate \path{certificates/DELABELLED_EXPLICIT_CERTIFICATE.json} and
+re-derives the finite witnesses of Theorems~B--D with no character or
+conjugacy-class data. The imported classification universe is anchored to the
+public source arXiv:math/0611904; the audit trail lives in the companion
+\path{docs/}. See \path{REPRODUCE.md}.
+
+\bibliographystyle{plain}
+\bibliography{refs}
+\end{document}
