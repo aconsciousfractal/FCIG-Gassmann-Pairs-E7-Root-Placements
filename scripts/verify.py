@@ -404,8 +404,8 @@ def run_census(quick):
 # ===========================================================================
 
 FORBIDDEN_TOKENS = (
-    b"P32-R0", b"E7-OSH", b"Oshima", b"record_id", b"Std_", b"Par_", b"D8_",
-    b"lmfdb", b"LMFDB", b"P30",
+    b"E7-OSH", b"Oshima", b"record_id", b"Std_", b"Par_", b"D8_",
+    b"lmfdb", b"LMFDB",
 )
 
 

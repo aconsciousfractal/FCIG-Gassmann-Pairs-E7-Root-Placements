@@ -1,0 +1,4 @@
+# Release checksums for FCIG-Gassmann-Pairs-E7-Root-Placements v1.0.1
+# Generated 2026-08-03. This file is intentionally excluded from MANIFEST_SHA256.txt.
+1B704B9115697A1B21FF3A63345E2E8C5A8D4417B513C14E800A582CE1C36969  MANIFEST_SHA256.txt
+FE3CC3E7E095608D0EB6E49B5CB2F5C60F14ECF2365273671017DBA3630D03D0  paper/Explicit_Gassmann_Pairs_from_E7_Root-Subsystem_Placements_in_Sp6-2.pdf

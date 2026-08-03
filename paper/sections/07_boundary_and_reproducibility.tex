@@ -22,7 +22,9 @@ equivalence \emph{without character or conjugacy-class data}: it
 partitions $H\cup K$ into ambient conjugacy classes by direct conjugation
 closure under the seven generators and compares per-class counts, finding
 $5$, $11$, and $17$ classes met per pair with equal counts in every class.
-The two engines are cross-pinned by the SHA-256 hash of the certificate.
+The two engines are cross-pinned by the SHA-256 hash of the certificate.  The
+three hashes below refer only to files distributed with the companion
+repository, so every entry can be checked by a reader.
 
 \begin{center}
 \small
@@ -31,38 +33,23 @@ The two engines are cross-pinned by the SHA-256 hash of the certificate.
 Artifact & SHA-256 \\
 \midrule
 de-labelled explicit certificate &
-\texttt{4e2d69ffab32a5dbc0505c453367e3b9}\\
-& \texttt{28de0e9ffdfbb8e7284af5204c2e3633} \\
-placement census result (46 rows) &
-\texttt{49fa0d796f7a1467cb91e9867dcaf860}\\
-& \texttt{f84776d7556dd6791a92a2c0e1677312} \\
-relation-lattice result &
-\texttt{1a7b7005172f528d85ed740bfd3f1010}\\
-& \texttt{2c4707430288abea2c4a8f238de50239} \\
-primary certificate verification &
-\texttt{d86bd02bb0d509e7916ce016ac4f43fa}\\
-& \texttt{7c1296773c1feb6f2a86be7176f76ab1} \\
-independent self-contained replay &
-\texttt{e78e3d8f4c1306198812d1927225a60a}\\
-& \texttt{4f8bc9efc0e8a47558a46921adeda171} \\
-editorial red-team and prior-art audit &
-\texttt{cd0ec098c9f07397fc3449d3f2e44f55}\\
-& \texttt{d4c5c26f67cf83438ae35aa6f8bc457a} \\
-LMFDB generator snapshot &
-\texttt{f43990a1b820eb1ebd1ed8650a213034}\\
-& \texttt{fc887209dd54ae9da89fc7e2002090c2} \\
+\texttt{a1f2879aa2c632867279cc794dec2753}\\
+& \texttt{e00b0d1545933084bbf79e44b376f552} \\
+declared Oshima placement rows &
+\texttt{11657ad38c1290fce483a7f8072fab0c}\\
+& \texttt{23c62fc587c3b0669b9256cea8c3b632} \\
+standalone verifier &
+\texttt{572dfc1500b76d95608060ce63b9b2e1}\\
+& \texttt{b5e5d7e879ae655f8d7a9e54eabdd675} \\
 \bottomrule
 \end{tabular}
 \end{center}
 
-Of the artifacts pinned above, the de-labelled certificate is the object
-shipped in the companion repository, and it is re-verified byte-for-byte by
-the standalone verifier (\hyperref[sec:availability]{Data and Code
-Availability}). The remaining six hashes pin the internal development chain
---- the primary census, relation-lattice, verification, independent-replay,
-editorial-red-team, and LMFDB-snapshot artifacts --- for provenance and audit;
-those internal artifacts are not shipped, and the shipped public verification
-rebuilds their content from scratch rather than reading them.
+All three artifacts are shipped in the companion repository and are also
+covered by its public checksum manifests.  The standalone verifier reads the
+placement rows for the census engine and the de-labelled certificate for the
+witness engine; neither engine reads the other engine's input.  See
+\hyperref[sec:availability]{Data and Code Availability} for the exact commands.
 
 The following claims are explicitly not made: no new classification of
 root subsystems or reflection subgroups; no classification of the

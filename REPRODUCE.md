@@ -66,16 +66,17 @@ the standard library, and re-derives:
 Exit code 0 and `"pass": true` mean every check succeeded. The full run writes
 `results/verification.json`.
 
-## Check the manifest
+## Check the package integrity
 
 ```bash
-# Linux/macOS:
-sha256sum -c MANIFEST_SHA256.txt
-# or, cross-platform:
-python -c "import hashlib; \
-[print('OK' if hashlib.sha256(open(p.strip(),'rb').read()).hexdigest().upper()==h else 'MISMATCH', p.strip()) \
- for h,p in (l.split(None,1) for l in open('MANIFEST_SHA256.txt') if l.strip() and not l.startswith('#'))]"
+python scripts/check_manifest.py
+python scripts/check_release.py
 ```
+
+The first command verifies every distributed source and certificate listed in
+`MANIFEST_SHA256.txt`. The second verifies that manifest and the compiled paper
+against `RELEASE_SHA256.txt`. Both checks reject malformed, duplicate, absolute,
+or parent-traversing paths and return a nonzero exit code on any mismatch.
 
 ## Build the paper
 
@@ -85,6 +86,7 @@ The manuscript is a multi-file LaTeX document: `paper/main.tex` inputs
 `\pdftrailerid{}`, so the build is timestamp-free. The PDF is **not** hash-pinned
 in `MANIFEST_SHA256.txt`, because PDF bytes still depend on the TeX
 distribution; the pinned, environment-independent object is the LaTeX source.
+The distributed PDF is separately pinned by `RELEASE_SHA256.txt`.
 Rebuild from `paper/` with the title-named job target:
 
 ```bash

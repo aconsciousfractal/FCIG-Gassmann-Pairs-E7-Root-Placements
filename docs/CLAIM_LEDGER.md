@@ -1,12 +1,13 @@
 # Claim Ledger (public package)
 
 One row per claim shipped with this package, with its verification pointer and
-scope caveat. (Added 2026-07-15 for uniformity with the sibling FCIG notes; the
-authoritative scope statement remains `docs/PUBLIC_CLAIM_BOUNDARY.md`.) Universe:
+scope caveat. The authoritative scope statement remains
+`docs/PUBLIC_CLAIM_BOUNDARY.md`. Universe:
 `G = W(E7)/{±1} ≅ Sp(6,2)` on the 63 antipodal `E7` root pairs, over the declared
 46 exceptional `E7` root-subsystem placement rows of Oshima's classification.
 
-Level column uses the official PAPP taxonomy (Gate-Disciplined-Computational-Mathematics/docs/CLAIM_LEVELS.md); added 2026-07-17 (ledger A-1).
+The level column uses the public taxonomy in
+[`Gate-Disciplined-Computational-Mathematics/docs/CLAIM_LEVELS.md`](https://github.com/aconsciousfractal/Gate-Disciplined-Computational-Mathematics/blob/main/docs/CLAIM_LEVELS.md).
 
 | ID | Level | Claim | Verified by | Scope caveat |
 |---|---|---|---|---|

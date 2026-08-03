@@ -8,7 +8,8 @@ authors:
     orcid: "https://orcid.org/0009-0001-6176-6208"
 repository-code: "https://github.com/aconsciousfractal/FCIG-Gassmann-Pairs-E7-Root-Placements"
 license: MIT
-date-released: "2026-07-11"
+version: "1.0.1"
+date-released: "2026-08-03"
 keywords:
   - gassmann-equivalence
   - almost-conjugate-subgroups

@@ -207,7 +207,7 @@
       "three_pairs_gassmann_without_class_names": true
     },
     "detail": {
-      "certificate_sha256": "4E2D69FFAB32A5DBC0505C453367E3B928DE0E9FFDFBB8E7284AF5204C2E3633",
+      "certificate_sha256": "A1F2879AA2C632867279CC794DEC2753E00B0D1545933084BBF79E44B376F552",
       "class_supports": {
         "PAIR-1440": 17,
         "PAIR-16": 5,

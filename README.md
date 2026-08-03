@@ -7,6 +7,8 @@ Companion package for the paper
 
 PDF: [`paper/Explicit_Gassmann_Pairs_from_E7_Root-Subsystem_Placements_in_Sp6-2.pdf`](paper/Explicit_Gassmann_Pairs_from_E7_Root-Subsystem_Placements_in_Sp6-2.pdf)
 
+Release: [`v1.0.1`](https://github.com/aconsciousfractal/FCIG-Gassmann-Pairs-E7-Root-Placements/releases/tag/v1.0.1)
+
 ## What the paper proves
 
 Let `G = W(E7)/{±1} ≅ Sp(6,2)`, the simple group of order `1,451,520`, acting
@@ -78,9 +80,17 @@ Every number the verifier is responsible for (the Theorem A counts and orders,
 the Section 3.3 class supports, the Theorem C orbit profiles, the Corollary 6.1
 spectra, and the Theorem B lattice invariants) is recomputed and checked
 against its pinned value. A mismatch anywhere returns a nonzero exit code. The
-full run writes `results/verification.json`. The Appendix A generator matrices
-and the internal-provenance hash table in Section 7 are pinned for audit rather
-than recomputed by this verifier.
+full run writes `results/verification.json`. Section 7 identifies only the
+three distributed inputs that make the two replay paths independently
+checkable.
+
+Verify the complete source manifest and the compiled-paper release pins from
+the repository root:
+
+```bash
+python scripts/check_manifest.py
+python scripts/check_release.py
+```
 
 ## Repository layout
 
@@ -91,8 +101,9 @@ than recomputed by this verifier.
 | `scripts/e7_placement_rows_oshima.json` | the 46 declared placement rows (source: Oshima) |
 | `certificates/DELABELLED_EXPLICIT_CERTIFICATE.json` | the de-labelled explicit witness object |
 | `results/` | regenerated on replay (gitignored) |
-| `docs/` | claim boundary, source lock, gate history, red-team trail |
+| `docs/` | public claim boundary, source lock, claim ledger, and package validation |
 | `MANIFEST_SHA256.txt` | SHA-256 of every tracked source file (PDF excluded) |
+| `RELEASE_SHA256.txt` | SHA-256 pins for the source manifest and compiled paper |
 | `REPRODUCE.md` | replay and build instructions |
 
 ## Citation
@@ -102,6 +113,7 @@ than recomputed by this verifier.
   author = {Babanskyy, Oleksiy},
   title  = {Explicit {G}assmann Pairs from {$E_7$} Root-Subsystem Placements in {$\mathrm{Sp}(6,2)$}},
   year   = {2026},
+  note   = {Version 1.0.1},
   url    = {https://github.com/aconsciousfractal/FCIG-Gassmann-Pairs-E7-Root-Placements}
 }
 ```
